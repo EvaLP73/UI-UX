@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/Tarefa15_EvaLamas.iml" filepath="$PROJECT_DIR$/.idea/Tarefa15_EvaLamas.iml" />
+      <module fileurl="file://$PROJECT_DIR$/reservasExcursiones/reservasExcursiones.iml" filepath="$PROJECT_DIR$/reservasExcursiones/reservasExcursiones.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tiempoDescuento/tiempoDescuento.iml" filepath="$PROJECT_DIR$/tiempoDescuento/tiempoDescuento.iml" />
+    </modules>
+  </component>
+</project>
